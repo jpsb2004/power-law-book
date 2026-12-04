@@ -1,8 +1,8 @@
 {
-  "asOf": "2026-12-03 21:34 UTC",
-  "snapshotAsOf": "2026-12-03 21:34 UTC",
+  "asOf": "2026-12-04 11:04 UTC",
+  "snapshotAsOf": "2026-12-04 11:04 UTC",
   "method": "standard-library fetch of Yahoo chart data; FX applied by date; YTD, 1y, vol recomputed in Python and as Excel formulas",
-  "status": "not comparable",
+  "status": "pass",
   "tolerancePp": 0.05,
   "rows": [
     {
@@ -29,16 +29,24 @@
     },
     {
       "ticker": "PETR4.SA",
-      "status": "not comparable",
-      "reason": "no independent close for 2026-12-03, last is 2026-12-02",
+      "status": "pass",
+      "reason": null,
       "lastBar": "2026-12-03",
-      "independent": null,
-      "pipeline": {
-        "ytd": 39.7156,
-        "ret1y": 32.2558,
-        "vol": 36.9868
+      "independent": {
+        "ytd": 41.5133,
+        "ret1y": 33.4492,
+        "vol": 36.9197
       },
-      "diffPp": null,
+      "pipeline": {
+        "ytd": 41.5132,
+        "ret1y": 33.4494,
+        "vol": 36.9196
+      },
+      "diffPp": {
+        "ytd": 0.0001,
+        "ret1y": -0.0001,
+        "vol": 0.0001
+      },
       "lastClose": "2026-12-03"
     },
     {
@@ -64,5 +72,5 @@
       "lastClose": "2026-12-03"
     }
   ],
-  "maxAbsDiffPp": 0.0
+  "maxAbsDiffPp": 0.0001
 }
