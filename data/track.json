@@ -295,6 +295,12 @@
       "book": "20d7369997",
       "usd": 86.837,
       "hedged": 88.1389
+    },
+    {
+      "date": "2026-12-10",
+      "book": "20d7369997",
+      "usd": 83.7711,
+      "hedged": 84.9846
     }
   ],
   "note": "Inception set to the date the P0 changes were merged (author decision, 14 Oct 2026). Days after it are appended by each refresh and never revised."
