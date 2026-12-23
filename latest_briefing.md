@@ -1,28 +1,26 @@
 # THESIS INITIATION REPORT
 ## The Power Law Book: Quantifying Physical Bottlenecks of the Global AI CapEx Supercycle
 
-**Daily note — 22 December 2026**  
-*Data as of 2026-12-22 03:21 UTC · 23 positions · base USD · index 121.00*
+**Daily note — 23 December 2026**  
+*Data as of 2026-12-23 02:20 UTC · 23 positions · base USD · index 121.01*
 
 ---
 
 ## Summary
-No position moved beyond the 2σ alert threshold. The book sits at index 121.00, +20.7% year to date in the hindsight backtest, with 27.2% annualised volatility and a -24.9% maximum drawdown over the window.
+No position moved beyond the 2σ alert threshold. The book sits at index 121.01, +19.2% year to date in the hindsight backtest, with 27.2% annualised volatility and a -24.9% maximum drawdown over the window.
 
 ## Signals
 
-**Substrate (43%)**
-
-**VST** +6.5% (+1.8σ). Volume ran 1.51x its 50-day average. Most recent headline: "Texas commission approves Comanche Peak, Amazon agreement to power data center - American Nuclear Society -- ANS" (American Nuclear Society -- ANS). Falsification on watch: Scarcity does not last. If new gas, solar and battery capacity, or data-centre load that arrives slower than forecast, pulls forward power and capacity prices back down, the margin goes with them; a regulatory cap on capacity prices or a market redesign in ERCOT or PJM can take it by rule. It is also a spread between power and gas prices, which can narrow for reasons that have nothing to do with AI.
-
-**LB** +6.7% (+1.8σ). Volume ran 1.29x its 50-day average. No headlines retrieved. Falsification on watch: Small float, and the data-centre revenue is a handful of contracts. Concentration cuts both ways: it fell 9.5% in a single session on 12 Aug 2026.
-
 **Compute (33%)**
 
-**2357.TW** +3.1% (+1.1σ). Volume ran 1.05x its 50-day average. Most recent headline: "ASUS suspends some AI server shipments as precaution; chairman says NVIDIA has not cut supply - International Business Times" (International Business Times). Falsification on watch: Server assembly is margin-thin with real customer concentration, and the legacy PC cycle still swamps the AI line in reported revenue.
+**ASML** -4.2% (-1.3σ). Volume ran 0.80x its 50-day average. Most recent headline: "Chip stocks fall after House passes bill tightening AI export controls - CNBC" (CNBC). Falsification on watch: Export controls widen. China is a large share of its sales, and a tighter Dutch or US licence regime cuts revenue at once; a foundry capex pause defers orders the multiple assumes.
+
+**AMD** -5.8% (-1.2σ). Volume ran 0.74x its 50-day average. Most recent headline: "Cathie Wood's ARK Has Been Adding AMD While Cutting NVIDIA. Today AMD Is Dropping 7% Even as Mizuho Raises Its Price Target - 24/7 Wall St." (24/7 Wall St.). Falsification on watch: The moat is software, not silicon. If CUDA holds, competitive hardware still does not convert into share, and the share gains are already in the multiple.
+
+**TSM** -3.1% (-1.0σ). Volume ran 0.67x its 50-day average. Most recent headline: "[News] Samsung May Be Second Foundry for Amazon, Google Next-Gen Server CPUs from 2028 Amid TSMC Capacity Crunch - TrendForce" (TrendForce). Falsification on watch: A Taiwan Strait event is not a drawdown, it is a permanent impairment — and the same event takes ^KS11 and 2357.TW with it. The single largest correlated risk here.
 
 ## Thesis check
-Substrate carried +1.99% on the day against Compute at -0.05%, a spread of +2.04pp. On a single session that supports the bottleneck thesis, though one day of relative performance is not evidence of a structural constraint — the thesis turns on lead times, not daily prints.
+Substrate carried -0.56% on the day against Compute at -2.99%, a spread of +2.43pp. On a single session that supports the bottleneck thesis, though one day of relative performance is not evidence of a structural constraint — the thesis turns on lead times, not daily prints.
 
 ## Scenario on deck
 **Grid Bottleneck** — Interconnection queues and transformer lead times, not chips, become the binding constraint on new capacity. Announced data-centre build slips. Modelled portfolio impact **+1.6%**, with Substrate +5.0%, Compute -3.5%, Materials +0.2%, Diversifiers -0.0%. The thesis trade working: the bottleneck is physical, and the book is long the bottleneck. These shocks are stated assumptions, not estimates from a covariance matrix.
@@ -32,6 +30,6 @@ Substrate carried +1.99% on the day against Compute at -0.05%, a spread of +2.04
 
 ---
 
-*Generated 2026-12-22 03:21 UTC by the data pipeline, rule-based (no model in the loop). Sources: google-news-rss, yahoo-chart-v8.*
+*Generated 2026-12-23 02:20 UTC by the data pipeline, rule-based (no model in the loop). Sources: google-news-rss, yahoo-chart-v8.*
 
 *Not investment advice. A personal research exercise. Prices are delayed and sourced from a free public endpoint. Performance figures are a backward-looking simulation of current weights, not a track record.*
