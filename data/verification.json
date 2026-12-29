@@ -1,6 +1,6 @@
 {
-  "asOf": "2026-12-26 02:22 UTC",
-  "snapshotAsOf": "2026-12-26 02:21 UTC",
+  "asOf": "2026-12-29 04:14 UTC",
+  "snapshotAsOf": "2026-12-29 04:14 UTC",
   "method": "standard-library fetch of Yahoo chart data; FX applied by date; YTD, 1y, vol recomputed in Python and as Excel formulas",
   "status": "pass",
   "tolerancePp": 0.05,
@@ -9,68 +9,68 @@
       "ticker": "AMD",
       "status": "pass",
       "reason": null,
-      "lastBar": "2026-12-24",
+      "lastBar": "2026-12-28",
       "independent": {
-        "ytd": 115.2862,
-        "ret1y": 123.7778,
-        "vol": 78.5215
+        "ytd": 116.6421,
+        "ret1y": 124.5397,
+        "vol": 78.4141
       },
       "pipeline": {
-        "ytd": 115.2862,
-        "ret1y": 123.7779,
-        "vol": 78.5215
+        "ytd": 116.6421,
+        "ret1y": 124.5397,
+        "vol": 78.4141
       },
       "diffPp": {
         "ytd": 0.0,
-        "ret1y": -0.0,
+        "ret1y": 0.0,
         "vol": 0.0
       },
-      "lastClose": "2026-12-24"
+      "lastClose": "2026-12-28"
     },
     {
       "ticker": "PETR4.SA",
       "status": "pass",
       "reason": null,
-      "lastBar": "2026-12-23",
+      "lastBar": "2026-12-28",
       "independent": {
-        "ytd": 46.8697,
-        "ret1y": 48.8753,
-        "vol": 37.2752
+        "ytd": 49.2739,
+        "ret1y": 49.8663,
+        "vol": 37.3521
       },
       "pipeline": {
-        "ytd": 46.8698,
-        "ret1y": 48.8756,
-        "vol": 37.275
+        "ytd": 49.2741,
+        "ret1y": 49.8661,
+        "vol": 37.352
       },
       "diffPp": {
         "ytd": -0.0001,
-        "ret1y": -0.0003,
+        "ret1y": 0.0002,
         "vol": 0.0001
       },
-      "lastClose": "2026-12-23"
+      "lastClose": "2026-12-28"
     },
     {
       "ticker": "GLD",
       "status": "pass",
       "reason": null,
-      "lastBar": "2026-12-24",
+      "lastBar": "2026-12-28",
       "independent": {
-        "ytd": -16.5311,
-        "ret1y": -20.2284,
-        "vol": 30.3518
+        "ytd": -17.3898,
+        "ret1y": -17.4561,
+        "vol": 30.0066
       },
       "pipeline": {
-        "ytd": -16.5311,
-        "ret1y": -20.2284,
-        "vol": 30.3518
+        "ytd": -17.3898,
+        "ret1y": -17.4561,
+        "vol": 30.0067
       },
       "diffPp": {
-        "ytd": 0.0,
-        "ret1y": 0.0,
+        "ytd": -0.0,
+        "ret1y": -0.0,
         "vol": -0.0
       },
-      "lastClose": "2026-12-24"
+      "lastClose": "2026-12-28"
     }
   ],
-  "maxAbsDiffPp": 0.0003
+  "maxAbsDiffPp": 0.0002
 }
