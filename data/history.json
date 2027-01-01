@@ -1,22 +1,5 @@
 [
   {
-    "at": 1792007803524,
-    "index": 136.6917,
-    "indexHedged": 135.0982,
-    "ytd": 44.90629283449466,
-    "ytdHedged": 43.24755330767353,
-    "priced": 23,
-    "book": "8e143aa2ba",
-    "positions": 23,
-    "failures": [],
-    "biggestMove": {
-      "ticker": "URA",
-      "was": 37.38,
-      "now": 37.38,
-      "move": 0
-    }
-  },
-  {
     "at": 1792008005284,
     "index": 136.691,
     "indexHedged": 135.0982,
@@ -1017,6 +1000,23 @@
       "was": 56.46,
       "now": 53.82,
       "move": -4.675876726886292
+    }
+  },
+  {
+    "at": 1798771545091,
+    "index": 119.5915,
+    "indexHedged": 116.3679,
+    "ytd": 19.591499999999996,
+    "ytdHedged": 16.367900000000006,
+    "priced": 23,
+    "book": "20d7369997",
+    "positions": 23,
+    "failures": [],
+    "biggestMove": {
+      "ticker": "CRWV",
+      "was": 53.82,
+      "now": 51.57,
+      "move": -4.1806020066889635
     }
   }
 ]
