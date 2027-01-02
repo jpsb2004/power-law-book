@@ -1,8 +1,8 @@
 # THESIS INITIATION REPORT
 ## The Power Law Book: Quantifying Physical Bottlenecks of the Global AI CapEx Supercycle
 
-**Daily note — 01 January 2027**  
-*Data as of 2027-01-01 02:45 UTC · 23 positions · base USD · index 119.59*
+**Daily note — 02 January 2027**  
+*Data as of 2027-01-02 02:42 UTC · 23 positions · base USD · index 119.59*
 
 ---
 
@@ -27,6 +27,6 @@ Substrate carried -1.11% on the day against Compute at -1.16%, a spread of +0.06
 
 ---
 
-*Generated 2027-01-01 02:45 UTC by the data pipeline, rule-based (no model in the loop). Sources: google-news-rss, yahoo-chart-v8.*
+*Generated 2027-01-02 02:43 UTC by the data pipeline, rule-based (no model in the loop). Sources: google-news-rss, yahoo-chart-v8.*
 
 *Not investment advice. A personal research exercise. Prices are delayed and sourced from a free public endpoint. Performance figures are a backward-looking simulation of current weights, not a track record.*

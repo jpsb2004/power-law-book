@@ -1,6 +1,6 @@
 {
-  "asOf": "2027-01-01 02:45 UTC",
-  "snapshotAsOf": "2027-01-01 02:45 UTC",
+  "asOf": "2027-01-02 02:43 UTC",
+  "snapshotAsOf": "2027-01-02 02:42 UTC",
   "method": "standard-library fetch of Yahoo chart data; FX applied by date; YTD, 1y, vol recomputed in Python and as Excel formulas",
   "status": "pass",
   "tolerancePp": 0.05,
@@ -45,7 +45,7 @@
       "diffPp": {
         "ytd": -0.0001,
         "ret1y": -0.0001,
-        "vol": 0.0002
+        "vol": 0.0001
       },
       "lastClose": "2026-12-30"
     },
@@ -72,5 +72,5 @@
       "lastClose": "2026-12-31"
     }
   ],
-  "maxAbsDiffPp": 0.0002
+  "maxAbsDiffPp": 0.0001
 }
